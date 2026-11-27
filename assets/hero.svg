@@ -11,6 +11,7 @@
     .ph { opacity: 0; animation: show 12s steps(1) infinite; }
     .p2 { animation-delay: 4s; }
     .p3 { animation-delay: 8s; }
+    .p3 .line { font-size: 34px; }
     .ph .or { animation: gl-or 12s linear infinite; animation-delay: inherit; }
     .ph .cy { animation: gl-cy 12s linear infinite; animation-delay: inherit; }
     .ph .main { animation: gl-main 12s linear infinite; animation-delay: inherit; }
@@ -44,7 +45,7 @@
     <text class="line or">10+ лет в бурении</text>
     <text class="line main">10+ лет в бурении</text>
   </g>
-  <g class="ph p3" transform="translate(40 158)">
+  <g class="ph p3" transform="translate(40 156)">
     <text class="line cy">Основатель «Дяди Грэвела»</text>
     <text class="line or">Основатель «Дяди Грэвела»</text>
     <text class="line main">Основатель «Дяди Грэвела»</text>
