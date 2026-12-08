@@ -32,7 +32,7 @@
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".28"/></pattern>
   </defs>
   <rect class="bg" width="880" height="220" rx="4"/>
-  <text class="tag" x="40" y="46">◆ GITHUB · OILTSAR · САМАРА</text>
+  <text class="tag" x="40" y="46">◆ GITHUB · ASTY-DATA · САМАРА</text>
   <text class="name" x="40" y="86">Александр Царегородский</text>
 
   <g class="ph p1" transform="translate(40 158)">
