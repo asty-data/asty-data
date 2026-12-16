@@ -22,6 +22,8 @@
 
 🔸 📍 Живу в Самаре · открыт к предложениям: удалёнка или гибрид.
 
+🔸 📄 **[Резюме (PDF)](resume/Tsaregorodskiy_Analyst_DS.pdf)**
+
 <img src="assets/divider.svg" width="100%"/>
 
 ### 🤘 Умею
